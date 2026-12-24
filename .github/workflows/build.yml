@@ -13,6 +13,7 @@ jobs:
         run: |
           rc /fo app.res app.rc
           cl /O2 /std:c++14 /EHsc /utf-8 /I . /I src /I imgui src\main.cpp src\data.cpp src\platform.cpp src\ui.cpp imgui\imgui.cpp imgui\imgui_draw.cpp imgui\imgui_widgets.cpp imgui\imgui_tables.cpp imgui\backends\imgui_impl_win32.cpp imgui\backends\imgui_impl_dx11.cpp app.res /Fe:TodoLite.exe /link /SUBSYSTEM:WINDOWS d3d11.lib dxgi.lib dcomp.lib shell32.lib advapi32.lib dwmapi.lib user32.lib gdi32.lib comctl32.lib
+      - uses: actions/upload-artifact@v4
         with:
           name: TodoLite
           path: TodoLite.exe
