@@ -19,6 +19,9 @@ C++ + Dear ImGui + DirectX11, 单 exe 约 1MB, 实测内存约 3MB。
 - 托盘右键可切换 English / 简体中文
 - 生僻字也能正常显示(用到时自动补字形, 不预加载全字集省内存)
 
+## 演示
+<img width="720" height="765" alt="demo" src="https://github.com/user-attachments/assets/be5d956c-2b8a-45e9-889c-d5327b8bcb89" />
+
 ## 数据
 %APPDATA%\TodoLite\ (任务和设置都在这里, 不联网)
 
