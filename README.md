@@ -40,4 +40,4 @@ zig c++ -target x86_64-windows-gnu -O2 -std=c++14 -municode -s -o TodoLite.exe s
 MIT, 见 LICENSE。
 
 ## 特别感谢
-Linux.do 社区的支持
+感谢 [Linux.do](https://linux.do/) 社区的支持
