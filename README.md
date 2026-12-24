@@ -32,7 +32,6 @@ C++ + Dear ImGui + DirectX11, 单 exe 约 1MB, 实测内存约 3MB。
 需要 Dear ImGui v1.91.5 源码放 imgui/ 目录, 然后:
 zig c++ -target x86_64-windows-gnu -O2 -std=c++14 -municode -s -o TodoLite.exe src/main.cpp src/data.cpp src/platform.cpp src/ui.cpp imgui/imgui.cpp imgui/imgui_draw.cpp imgui/imgui_widgets.cpp imgui/imgui_tables.cpp imgui/backends/imgui_impl_win32.cpp imgui/backends/imgui_impl_dx11.cpp app.res -Isrc -Iimgui -ld3d11 -ldxgi -ld3dcompiler_47 -lshell32 -ladvapi32 -ldwmapi -ldcomp -luser32 -lgdi32 -lcomctl32 -Wl,--subsystem,windows
 
-GitHub Actions 会自动编译 (imgui 以 submodule 引入)。
 
 ## 许可
 MIT, 见 LICENSE。
