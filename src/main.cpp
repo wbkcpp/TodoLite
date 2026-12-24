@@ -20,6 +20,7 @@ static void BuildFonts() {
     for (std::map<int, std::string>::iterator it = g_editBufs.begin();
          it != g_editBufs.end(); ++it)
         builder.AddText(it->second.c_str());
+    g_bodyRanges.clear();   // BuildRanges 只追加不清空, 不清的话新字排在旧表终止符后面读不到
     builder.BuildRanges(&g_bodyRanges);
 
     io.Fonts->Clear();
