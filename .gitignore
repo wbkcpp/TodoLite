@@ -1,3 +1,17 @@
+# 编译产物
 *.exe
 *.res
 *.obj
+*.pdb
+*.ilk
+*.exp
+
+# Visual Studio / CMake 本地生成文件 (不提交)
+.vs/
+out/
+x64/
+Debug/
+Release/
+CMakeSettings.json
+*.user
+*.suo
